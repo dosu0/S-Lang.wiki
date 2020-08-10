@@ -1,4 +1,4 @@
-Welcome to the S-Lang wiki!
+# Welcome to the S-Lang wiki!
 
 This wiki will instruct you on the syntax of the programming language
 
