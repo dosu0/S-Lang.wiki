@@ -12,3 +12,7 @@ Currently S-Lang is in alpha stages so, I wouldn't recommend doing anything mass
 
 S-Langs 's full release is NOT coming soon. What I can say however is that the beta version is coming late 2021. If you really want a sense for when the full release is coming I would say in the next 5 years (or less).
 
+# How can I view releases?
+
+Go [here](https://github.com/Platinum-Phoenix/S-Lang/releases) to see a list of all releases and there downloads.
+
